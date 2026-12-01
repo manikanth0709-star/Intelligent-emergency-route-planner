@@ -1,0 +1,77 @@
+# 50 KM Regional OpenStreetMap Medical Corridor Dataset (Punjab, India)
+# SIH 2024 - SIH1617: Dynamic Route Rationalization Model
+# Geographic Scope: Punjab Emergency Medical Network (50 KM Radius)
+# Center: Ludhiana / Punjab Medical Corridor (30.9010 N, 75.8395 E)
+# Format: [TYPE], ID, Name, Latitude, Longitude, Category, IsHospital
+NODE,0,Punjab Central Emergency Hub (Bharat Nagar),30.901000,75.839500,Dispatch,false
+NODE,1,Clock Tower (Ghanta Ghar) Chowk,30.912500,75.854500,Rotary,false
+NODE,2,Jalandhar Bypass Interchange (NH-44),30.938500,75.831500,Interchange,false
+NODE,3,Samrala Chowk (NH-5 Chandigarh Road),30.910500,75.882500,Rotary,false
+NODE,4,Sherpur Chowk (GT Road Industrial),30.886500,75.891500,Chokepoint,false
+NODE,5,Gill Chowk (Malerkotla Arterial),30.887500,75.858500,Arterial,false
+NODE,6,Ferozepur Road Elevated Junction (NH-703),30.893500,75.812500,Expressway,false
+NODE,7,Southern Bypass Expressway Interchange,30.862500,75.811500,Expressway,false
+NODE,8,Dhandari Kalan Industrial Toll (NH-44),30.867500,75.938500,TollPlaza,false
+NODE,9,Sahnewal Airport & Highway Junction,30.849500,75.998500,Expressway,false
+NODE,10,Doraha Canal Toll Plaza (NH-44),30.812500,76.035500,TollPlaza,false
+NODE,11,Khanna GT Road Interchange (Asia Grain Hub),30.706500,76.218500,Interchange,false
+NODE,12,Ladhowal Sutlej Toll Plaza (NH-44 North),30.978500,75.795500,TollPlaza,false
+NODE,13,Phillaur Fort Highway Crossing,31.021500,75.782500,Arterial,false
+NODE,14,Phagwara Sugar Mill Interchange (NH-44),31.221500,75.771500,Interchange,false
+NODE,15,Mullanpur Dakha Highway Hub (NH-703),30.862500,75.698500,Arterial,false
+NODE,16,Jagraon Bus Terminal Bypass (NH-703 West),30.785500,75.478500,Expressway,false
+NODE,17,Dehlon Crossroad (Ludhiana-Malerkotla),30.765500,75.882500,Arterial,false
+NODE,18,Ahmedgarh Mandi Junction (Southern Boundary),30.682500,75.828500,Arterial,false
+NODE,19,Pakhowal Road Expressway Terminal,30.845500,75.798500,Expressway,false
+NODE,20,Hambran Road Canal Junction,30.932500,75.792500,Arterial,false
+NODE,21,Neelon Bridge (Sirhind Canal Corridor),30.868500,76.121500,Bridge,false
+NODE,22,Raikot Rural Emergency Crossroad,30.648500,75.602500,Arterial,false
+NODE,23,Hero DMC Heart & Trauma Institute (Ludhiana),30.912500,75.834500,Hospital,true
+NODE,24,CMC Hospital (Christian Medical College),30.914500,75.862500,Hospital,true
+NODE,25,SPS Hospitals (Satguru Partap Singh),30.887500,75.892500,Hospital,true
+NODE,26,Fortis Hospital Ludhiana (Chandigarh Road),30.902500,75.922500,Hospital,true
+NODE,27,Civil Hospital Ludhiana (Govt Trauma),30.905500,75.851500,Hospital,true
+NODE,28,Deep Hospital (Model Town Ludhiana),30.883500,75.838500,Hospital,true
+NODE,29,Pancham Hospital (Ludhiana South),30.871500,75.821500,Hospital,true
+NODE,30,Max Super Speciality Hospital Mohali,30.722500,76.711500,Hospital,true
+NODE,31,Fortis Hospital Mohali (Punjab),30.702500,76.721500,Hospital,true
+NODE,32,Patel Hospital Jalandhar (Punjab),31.321500,75.578500,Hospital,true
+NODE,33,Civil Hospital Jalandhar (Punjab),31.329500,75.584500,Hospital,true
+NODE,34,Ivy Hospital Khanna (GT Road Punjab),30.712500,76.224500,Hospital,true
+
+# Format: [TYPE], FromNode, ToNode, DistanceKm, SpeedLimitKmh, TrafficMultiplier, RoadName
+EDGE,0,1,1.8,45.0,1.2,Mall Road Central
+EDGE,0,6,2.8,65.0,1.1,Ferozepur Road Elevated Expressway
+EDGE,0,23,1.4,45.0,1.1,Tagore Nagar Medical Way (DMC)
+EDGE,1,24,1.2,40.0,1.3,Brown Road Hospital Access (CMC)
+EDGE,1,2,3.6,60.0,1.3,Old GT Road North
+EDGE,1,3,2.9,50.0,1.4,Link Road Samrala Chowk
+EDGE,1,27,0.9,40.0,1.2,Jail Road Civil Access
+EDGE,0,5,2.2,50.0,1.3,Gill Road Arterial
+EDGE,5,28,2.1,45.0,1.2,Model Town Main Boulevard
+EDGE,6,7,4.2,70.0,1.1,Southern Bypass High-Speed Link
+EDGE,7,29,1.5,50.0,1.1,Ludhiana South Medical Access
+EDGE,7,19,2.4,65.0,1.1,Pakhowal Road Expressway Corridor
+EDGE,3,26,4.2,75.0,1.1,Chandigarh Road Fortis Corridor
+EDGE,3,4,2.8,60.0,1.5,Cheema Chowk Link Road
+EDGE,4,25,0.8,45.0,1.2,Sherpur Chowk SPS Access
+EDGE,4,8,4.8,75.0,1.3,GT Road Dhandari Industrial Corridor
+EDGE,8,9,6.4,85.0,1.1,NH-44 Sahnewal Airport Expressway
+EDGE,9,10,5.2,85.0,1.1,NH-44 Doraha Canal Expressway
+EDGE,10,11,18.5,90.0,1.2,NH-44 Khanna Grand Trunk Highway
+EDGE,11,34,1.4,50.0,1.1,Khanna GT Road Medical Ramp (Ivy)
+EDGE,9,21,12.4,75.0,1.1,Neelon Sirhind Canal Corridor
+EDGE,2,12,5.8,85.0,1.1,Ladhowal Sutlej River Bridge (NH-44)
+EDGE,12,13,5.6,80.0,1.1,Phillaur Fort Highway Corridor
+EDGE,13,14,18.2,90.0,1.2,NH-44 Phagwara Highway Link
+EDGE,14,32,18.4,85.0,1.3,Phagwara-Jalandhar Medical Arterial
+EDGE,32,33,1.6,45.0,1.2,Civil Lines Jalandhar Access
+EDGE,6,15,12.2,80.0,1.2,Ferozepur Road Mullanpur Corridor
+EDGE,15,16,24.5,85.0,1.1,NH-703 Jagraon Highway Expressway
+EDGE,15,22,18.6,70.0,1.1,Mullanpur-Raikot Arterial Link
+EDGE,5,17,13.8,70.0,1.3,Dehlon Malerkotla Highway
+EDGE,17,18,10.2,65.0,1.2,Ahmedgarh Mandi Rural Connector
+EDGE,2,20,4.6,60.0,1.2,Hambran Road Canal Arterial
+EDGE,20,12,6.8,70.0,1.1,Sutlej River Embankment Link
+EDGE,26,30,78.5,95.0,1.2,NH-5 Ludhiana-Mohali Expressway
+EDGE,30,31,2.6,60.0,1.2,Mohali Medical Sector Corridor
